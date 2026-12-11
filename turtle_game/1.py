@@ -32,6 +32,7 @@ obj=turtle.Turtle()
 
 
 # HERD OF TURTLE 
+
 # ram=turtle.Turtle()
 # ram.pensize(10)
 # ram.pencolor("red")
@@ -58,4 +59,35 @@ obj=turtle.Turtle()
 
 
 
+# =======================================
+# ======= FOR LOOP ======================
+# =======================================
 
+# screen.bgcolor("lightgreen")
+# obj.color("blue")
+# obj.shape('turtle')
+# obj.up()
+# dist=5
+# for _ in range(60):
+#     obj.stamp()
+#     obj.forward(dist)
+#     obj.right(24)
+#     dist+=2
+# screen.exitonclick()
+
+
+# =======================================
+# ======= MIXED UP ======================
+# =======================================
+
+screen.bgcolor("lightgreen")
+obj.color("blue")
+obj.shape("turtle")
+obj.penup()
+
+for _ in range(10):
+    obj.forward(50)
+    obj.stamp()
+    obj.forward(-50)
+    obj.right(36)
+screen.exitonclick()
